@@ -1,0 +1,1 @@
+For my library code assignment I did it so whenever a 10 digit code is put into the input it determines whether you are a student in computing and engineering or if you are a student in Arts and Sciences. If the code it less then or greater then 10 digits it can not determine whether you are in any of those classes so you have to redo the number you input until it equals 10
